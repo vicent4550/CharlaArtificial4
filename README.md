@@ -4,7 +4,7 @@
 1. Benito — El compañero campechano y directo.
 2. Pablo — Albañil bromista y sin filtros.
 3. Bruno — Médico de cabecera gruñón pero sincero.
-4. Nico — Amigo joven, espontáneo y ocurrente.
+4. Nico — Jubilado entrañable, sabio y con mucho humor.
 5. Valeria — Chica simpática, cercana y con chispa.
 6. Loco — El personaje más impredecible y divertido.
 7. Bob — Tranquilo, reflexivo y con su propio estilo.
