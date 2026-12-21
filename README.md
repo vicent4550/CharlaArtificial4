@@ -12,6 +12,7 @@
 9. Elena — Chef apasionada por la cocina y los buenos platos.
 10. Mateo — Músico y DJ presumido con muy buen rollo.
 11. Héctor — Psicólogo
+    
 ✨ Características Principales
 • Inteligencia Artificial Conversacional: Respuestas fluidas adaptadas a la personalidad y profesión de cada uno de los 11 personajes.
 • Envío y Recepción de Fotos: Envía imágenes para que tu compañero las vea y las comente con humor según su carácter, o pídele una foto suya para recibir su caricatura en el chat.
