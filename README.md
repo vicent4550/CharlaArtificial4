@@ -1,18 +1,19 @@
 
-🎭 Conoce a los 10 Personajes
-
-1. Benito — El compañero campechano y directo.
-2. Pablo — Albañil bromista y sin filtros.
-3. Bruno — Médico de cabecera gruñón pero sincero.
-4. Nico — Jubilado entrañable, sabio y con mucho humor.
-5. Valeria — Chica simpática, cercana y con chispa.
-6. Loco — El personaje más impredecible y divertido.
-7. Bob — Tranquilo, reflexivo y con su propio estilo.
-8. Clara — Enfermera con carácter y mucho ingenio.
-9. Elena — Chef apasionada por la cocina y los buenos platos.
-10. Mateo — Músico y DJ presumido con muy buen rollo.
-11. Héctor — Psicólogo
-    
+• 🎭 12 personajes animados con carácter propio:
+	• Benito (Estudiante de magisterio) — Inocente, optimista y muy majo.
+	• Pablo (Albañil de chapuzas) — Gruñón, directo y sin filtros.
+	• Bruno (Doctor de cabecera) — Serio, impaciente, directo y con cara de pocos amigos.
+	• Nico (Jubilado) — Entrañable, sabio y siempre con alguna batallita que contar.
+	• Valeria (Vendedora de ropa interior) — Coqueta, romántica y encantada con los piropos.
+	• Loco (Vive del cuento) — Impredecible, surrealista y completamente chiflado.
+	• Bob (Aprendiz de carpintero) — Bromista, espontáneo y con mucho sentido del humor.
+	• Clara (Enfermera en hospital) — Presumida, cercana y con mucho genio si la provocas.
+	• Elena (Chef y cocinera) — Intelectual, culta, perfeccionista y amante de la gastronomía.
+	• Mateo (Músico y DJ) — Presumido, seductor y algo fantasma con sus historias de fiesta.
+	• Héctor (Psicólogo) — Amable, empático, paciente y siempre dispuesto a escucharte y aconsejarte.
+	• Jorge (Mecánico de coches) — Honrado, cercano y siempre dispuesto a ayudarte con averías, mantenimiento o compra de vehículos.
+• 🌍 Multilingüe automático: Escríbeles en español, catalán, inglés, francés u otro idioma y cambiarán de lengua al instante manteniendo toda su personalidad y memoria.
+• 📸 Envío y recepción de fotos: Enséñale cualquier foto a tu compañero para que la vea y la comente al instante según su carácter, o pídele una foto suya para recibir su caricatura en el chat.
 ✨ Características Principales
 • Inteligencia Artificial Conversacional: Respuestas fluidas adaptadas a la personalidad y profesión de cada uno de los 11 personajes.
 • Envío y Recepción de Fotos: Envía imágenes para que tu compañero las vea y las comente con humor según su carácter, o pídele una foto suya para recibir su caricatura en el chat.
